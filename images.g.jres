@@ -1,0 +1,32 @@
+{
+    "image2": {
+        "data": "hwQQABAAAAAiIiIiIiIiIiIREREREREiEhIRERERISESIRERERESIRIREhERIREhEhEhERESESESERESIRERIRIRESESEREhEhERIRIRESESERESIRERIRIRIREREhEhEhESEREhESESIRERERESIRISERERESEhIhERERERESIiIiIiIiIiIg==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Enemy 1"
+    },
+    "image3": {
+        "data": "hwQQABAAAABEREREREREREQRERERERFEFBQRERERQUEUQREREREUQRQRFBERQRFBFBFBEREUEUEUEREUQRERQRQREUEUERFBFBERQRQREUEUEREUQRERQRQRQRERFBFBFBEUERFBEUEUQREREREUQRQUEREREUFBRBEREREREURERERERERERA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Enemy 2"
+    },
+    "image4": {
+        "data": "hwQQABAAAACqqqqqqqqqqhoRERERERGhGhEREREREaEaERERERERoRoRERERERGhGhEREREREaEaESESIRERoRoRERESERGhGhERERIREaEaESESIRERoRoRERERERGhGhEREREREaEaERERERERoRoRERERERGhGhEREREREaGqqqqqqqqqqg==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Enemy 3"
+    },
+    "image1": {
+        "data": "hwQQABAAAAB3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3cXEXF3d3d3dxf/f/d3d3d3F/9/d393d3d3d3d3f3d3d3d3d3d/d3d3F/9/d393d3cX/3/3d3d3dxcRcXd3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3dw==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Player 1"
+    },
+    "image5": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAsL0AAAAAAAC8vQwAAAAAu1xVvAsAAABbVVFVCwAAAFxVUVXMAAC7VRURVbULAN0VERER1Q0Au1UVEVW1CwDAXFVRVcwAAABbVVFVCwAAALtcVbwLAAAAALy9DAAAAAAAsL0AAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Star"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
